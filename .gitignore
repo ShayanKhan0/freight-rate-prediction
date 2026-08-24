@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+
+# Assessment data and brief — provided material, not part of the solution
+data/
+assessment-brief.md
+*.pdf
+
+# Report and its figures, submitted separately
+*.docx
+figures/
+make_figures.py
+
+# Scorer output
+scorer_results/
